@@ -7,4 +7,4 @@ Slackbot-workout currently runs on the Mac mini in the iOS pod area.
 - Countdown
 - More exercises
 - Video link with each exercise
-- Stats at end of day
+- Stats at beginning and end of day automatically
