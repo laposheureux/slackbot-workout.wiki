@@ -1,7 +1,7 @@
-### Welcome to the slackbot-workout wiki!
-slackbot-workout currently runs on the Mac mini in the iOS pod area.
+## Welcome to the slackbot-workout wiki!
+Slackbot-workout currently runs on the Mac mini in the iOS pod area.
 
-##### Ideas
+#### Ideas
 - End of day @channel workout
 - Block @chichi from rotation
 - Countdown
