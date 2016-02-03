@@ -10,3 +10,4 @@ Slackbot-workout currently runs on the Mac mini in the iOS pod area.
 - Stats at beginning and end of day automatically
 - Morning yoga warmup session notice
 - Require a reaction to count to the workout as having been completed
+- Each person opt in to easy/ medium/ hard mode. The mode determines how many times they're chosen.
